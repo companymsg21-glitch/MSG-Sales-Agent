@@ -1,5 +1,0 @@
-[
-  {"id":"sales","channel":"email","prefix":"SALES","purpose":"Opted-in website enquiries","categories":["salon","bakery","restaurant","retail"]},
-  {"id":"partners","channel":"email","prefix":"PARTNERS","purpose":"Opted-in agency or referral partner conversations","categories":["agency","marketing agency","digital agency"]},
-  {"id":"support-wa","channel":"whatsapp","prefix":"SUPPORT_WA","purpose":"Opted-in WhatsApp customer enquiries","categories":["salon","bakery","restaurant","agency"]}
-]

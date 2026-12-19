@@ -1,2 +1,0 @@
-# No external Python dependencies.
-# Python 3.9+; 3.12 recommended.

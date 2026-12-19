@@ -1,0 +1,25 @@
+{
+  "name": "msg-saathi-sales-agent",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "MSG Saathi Sales Agent — local-first bounded AI SDR / CRM migrated to Node.js",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@types/nodemailer": "^8.0.2",
+    "express": "^5.1.0",
+    "nodemailer": "^10.6.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

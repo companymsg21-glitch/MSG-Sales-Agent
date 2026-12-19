@@ -1,0 +1,7 @@
+{
+  "name": "MSG Saathi Sales Agent",
+  "description": "Local-first, bounded AI SDR and CRM dashboard for prospecting, scoring, outreach drafting, reply classification, and funnel tracking.",
+  "requestFramePermissions": [],
+  "capabilities": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

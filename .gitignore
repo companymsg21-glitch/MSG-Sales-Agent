@@ -1,0 +1,39 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+coverage/
+*.log
+
+# Environment & secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+data/sender_profiles.json
+
+# Sensitive runtime CRM & state data
+data/state.json
+data/*.tmp
+data/*.sqlite3
+data/*.sqlite3-journal
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+data/*.pid
+data/server.log
+backups/
+data/leads.csv
+data/export.csv
+data/osm.json
+data/report.html
+data/demo_report.html
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
