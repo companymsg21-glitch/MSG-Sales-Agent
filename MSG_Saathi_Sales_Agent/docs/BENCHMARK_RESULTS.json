@@ -1,0 +1,11 @@
+{
+  "data": "SYNTHETIC ONLY",
+  "candidate_records": 1000,
+  "qualified_demo": 1000,
+  "drafts": 1000,
+  "duration_seconds": 0.182,
+  "real_messages_sent": 0,
+  "real_qualified": 0,
+  "scope": "Local import + dedup + deterministic scoring + template draft only; no remote discovery or LLM.",
+  "peak_process_rss_kib_linux": 22784
+}

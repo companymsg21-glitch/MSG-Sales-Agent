@@ -1,0 +1,26 @@
+test_candidate_metric_real_only (test_agent.AgentTests.test_candidate_metric_real_only) ... ok
+test_category_routing_unique_only (test_agent.AgentTests.test_category_routing_unique_only) ... ok
+test_consent_after_draft (test_agent.AgentTests.test_consent_after_draft) ... ok
+test_daily_cap (test_agent.AgentTests.test_daily_cap) ... ok
+test_dedup (test_agent.AgentTests.test_dedup) ... ok
+test_demo_never_counted_or_contactable (test_agent.AgentTests.test_demo_never_counted_or_contactable) ... ok
+test_duplicate_contact_no_double_outreach (test_agent.AgentTests.test_duplicate_contact_no_double_outreach) ... ok
+test_enrichment_after_discovery (test_agent.AgentTests.test_enrichment_after_discovery) ... ok
+test_followup_once (test_agent.AgentTests.test_followup_once) ... ok
+test_free_pipeline_and_hourly_metric (test_agent.AgentTests.test_free_pipeline_and_hourly_metric) ... ok
+test_inbound_ref_no_duplicate (test_agent.AgentTests.test_inbound_ref_no_duplicate) ... ok
+test_live_flags (test_agent.AgentTests.test_live_flags) ... ok
+test_multi_sender_cap_shared (test_agent.AgentTests.test_multi_sender_cap_shared) ... ok
+test_multi_sender_explicit_routes_and_global_cap (test_agent.AgentTests.test_multi_sender_explicit_routes_and_global_cap) ... ok
+test_no_consent_no_send (test_agent.AgentTests.test_no_consent_no_send) ... ok
+test_optout_stops_related_contact (test_agent.AgentTests.test_optout_stops_related_contact) ... ok
+test_osm_missing_website_not_claim (test_agent.AgentTests.test_osm_missing_website_not_claim) ... ok
+test_qualification (test_agent.AgentTests.test_qualification) ... ok
+test_reply_classification (test_agent.AgentTests.test_reply_classification) ... ok
+test_report_escapes_and_export (test_agent.AgentTests.test_report_escapes_and_export) ... ok
+test_uncertain_send_no_retry (test_agent.AgentTests.test_uncertain_send_no_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.069s
+
+OK

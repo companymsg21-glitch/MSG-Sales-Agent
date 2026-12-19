@@ -1,0 +1,4 @@
+MSG Saathi Sales Agent V1.0
+Selected third-party code and references are included under their upstream MIT licenses; see third_party/*.txt.
+New integration code is provided to the user for their own project. No third-party branding or affiliation is asserted.
+No liability or performance guarantee; evaluate before real usage.
